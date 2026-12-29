@@ -1,139 +1,139 @@
 {
-  "timestamp": "2026-11-29T03:51:49.425Z",
+  "timestamp": "2026-12-29T10:19:24.002Z",
   "players": {
     "Leihrio": {
       "Overall": {
-        "rank": 560555,
+        "rank": 568894,
         "level": 1385,
         "xp": 6376341
       },
       "Attack": {
-        "rank": 904377,
+        "rank": 916336,
         "level": 46,
         "xp": 68385
       },
       "Defence": {
-        "rank": 525126,
+        "rank": 531916,
         "level": 72,
         "xp": 964330
       },
       "Strength": {
-        "rank": 947302,
+        "rank": 959641,
         "level": 44,
         "xp": 56535
       },
       "Constitution": {
-        "rank": 648841,
+        "rank": 657547,
         "level": 67,
         "xp": 603240
       },
       "Ranged": {
-        "rank": 637656,
+        "rank": 646178,
         "level": 56,
         "xp": 190275
       },
       "Prayer": {
-        "rank": 644024,
+        "rank": 654342,
         "level": 49,
         "xp": 96586
       },
       "Magic": {
-        "rank": 691224,
+        "rank": 701937,
         "level": 57,
         "xp": 216492
       },
       "Cooking": {
-        "rank": 955691,
+        "rank": 968396,
         "level": 37,
         "xp": 28103
       },
       "Woodcutting": {
-        "rank": 823386,
+        "rank": 833858,
         "level": 52,
         "xp": 124654
       },
       "Fletching": {
-        "rank": 674622,
+        "rank": 684912,
         "level": 47,
         "xp": 82731
       },
       "Fishing": {
-        "rank": 942972,
+        "rank": 957083,
         "level": 35,
         "xp": 24723
       },
       "Firemaking": {
-        "rank": 863531,
+        "rank": 874937,
         "level": 41,
         "xp": 43113
       },
       "Crafting": {
-        "rank": 509645,
+        "rank": 516923,
         "level": 65,
         "xp": 451859
       },
       "Smithing": {
-        "rank": 530071,
+        "rank": 537521,
         "level": 65,
         "xp": 488715
       },
       "Mining": {
-        "rank": 483708,
+        "rank": 490589,
         "level": 71,
         "xp": 838556
       },
       "Herblore": {
-        "rank": 676747,
+        "rank": 688757,
         "level": 27,
         "xp": 9955
       },
       "Agility": {
-        "rank": 553628,
+        "rank": 561340,
         "level": 50,
         "xp": 106116
       },
       "Thieving": {
-        "rank": 557688,
+        "rank": 567405,
         "level": 50,
         "xp": 111216
       },
       "Slayer": {
-        "rank": 508989,
+        "rank": 516468,
         "level": 56,
         "xp": 185105
       },
       "Farming": {
-        "rank": 506730,
+        "rank": 514711,
         "level": 41,
         "xp": 41503
       },
       "Runecrafting": {
-        "rank": 629665,
+        "rank": 638848,
         "level": 41,
         "xp": 44986
       },
       "Hunter": {
-        "rank": 641929,
+        "rank": 651901,
         "level": 23,
         "xp": 6482
       },
       "Construction": {
-        "rank": 514456,
+        "rank": 523543,
         "level": 51,
         "xp": 115420
       },
       "Summoning": {
-        "rank": 526293,
+        "rank": 533523,
         "level": 36,
         "xp": 25971
       },
       "Dungeoneering": {
-        "rank": 608718,
+        "rank": 619854,
         "level": 38,
         "xp": 31774
       },
       "Divination": {
-        "rank": 408279,
+        "rank": 414349,
         "level": 60,
         "xp": 296856
       },
@@ -143,151 +143,151 @@
         "xp": 0
       },
       "Archaeology": {
-        "rank": 377740,
+        "rank": 384236,
         "level": 33,
         "xp": 19251
       },
       "Necromancy": {
-        "rank": 215057,
+        "rank": 217223,
         "level": 74,
         "xp": 1103409
       }
     },
     "Qwacker22": {
       "Overall": {
-        "rank": 448506,
-        "level": 1722,
-        "xp": 20988680
+        "rank": 441733,
+        "level": 1764,
+        "xp": 24673934
       },
       "Attack": {
-        "rank": 474536,
+        "rank": 480508,
         "level": 76,
-        "xp": 1464409
+        "xp": 1472771
       },
       "Defence": {
-        "rank": 471662,
+        "rank": 475694,
         "level": 77,
-        "xp": 1498232
+        "xp": 1532973
       },
       "Strength": {
-        "rank": 400256,
+        "rank": 395178,
         "level": 85,
-        "xp": 3258713
+        "xp": 3458798
       },
       "Constitution": {
-        "rank": 480305,
+        "rank": 485418,
         "level": 81,
-        "xp": 2223958
+        "xp": 2246907
       },
       "Ranged": {
-        "rank": 603832,
-        "level": 60,
-        "xp": 282842
+        "rank": 600503,
+        "level": 61,
+        "xp": 309221
       },
       "Prayer": {
-        "rank": 560912,
+        "rank": 569841,
         "level": 55,
         "xp": 171037
       },
       "Magic": {
-        "rank": 588718,
+        "rank": 597938,
         "level": 66,
         "xp": 500272
       },
       "Cooking": {
-        "rank": 741416,
-        "level": 52,
-        "xp": 126861
+        "rank": 719423,
+        "level": 54,
+        "xp": 151144
       },
       "Woodcutting": {
-        "rank": 522816,
+        "rank": 529220,
         "level": 74,
-        "xp": 1122913
+        "xp": 1123453
       },
       "Fletching": {
-        "rank": 524881,
+        "rank": 531635,
         "level": 65,
-        "xp": 475202
+        "xp": 476663
       },
       "Fishing": {
-        "rank": 709602,
-        "level": 54,
-        "xp": 152107
+        "rank": 616289,
+        "level": 60,
+        "xp": 287422
       },
       "Firemaking": {
-        "rank": 462506,
+        "rank": 468066,
         "level": 71,
         "xp": 869933
       },
       "Crafting": {
-        "rank": 554736,
-        "level": 61,
-        "xp": 315755
+        "rank": 400637,
+        "level": 80,
+        "xp": 1987987
       },
       "Smithing": {
-        "rank": 351097,
+        "rank": 347290,
         "level": 82,
-        "xp": 2441827
+        "xp": 2586545
       },
       "Mining": {
-        "rank": 303842,
-        "level": 86,
-        "xp": 3785243
+        "rank": 290472,
+        "level": 88,
+        "xp": 4766377
       },
       "Herblore": {
-        "rank": 589152,
+        "rank": 598438,
         "level": 40,
         "xp": 37731
       },
       "Agility": {
-        "rank": 459406,
-        "level": 61,
-        "xp": 314349
+        "rank": 425107,
+        "level": 67,
+        "xp": 548958
       },
       "Thieving": {
-        "rank": 460102,
+        "rank": 467670,
         "level": 58,
         "xp": 236766
       },
       "Slayer": {
-        "rank": 477166,
-        "level": 60,
-        "xp": 290046
+        "rank": 478025,
+        "level": 61,
+        "xp": 313582
       },
       "Farming": {
-        "rank": 492693,
+        "rank": 500439,
         "level": 43,
         "xp": 51865
       },
       "Runecrafting": {
-        "rank": 713034,
+        "rank": 723497,
         "level": 33,
         "xp": 18581
       },
       "Hunter": {
-        "rank": 414837,
-        "level": 61,
-        "xp": 333610
+        "rank": 419006,
+        "level": 62,
+        "xp": 335823
       },
       "Construction": {
-        "rank": 498117,
+        "rank": 504326,
         "level": 53,
-        "xp": 140100
+        "xp": 144310
       },
       "Summoning": {
-        "rank": 468737,
+        "rank": 474720,
         "level": 50,
         "xp": 101464
       },
       "Dungeoneering": {
-        "rank": 491194,
+        "rank": 499510,
         "level": 53,
         "xp": 139371
       },
       "Divination": {
-        "rank": 400430,
-        "level": 63,
-        "xp": 381093
+        "rank": 395828,
+        "level": 67,
+        "xp": 549580
       },
       "Invention": {
         "rank": -1,
@@ -295,12 +295,12 @@
         "xp": 0
       },
       "Archaeology": {
-        "rank": 296897,
+        "rank": 300279,
         "level": 56,
         "xp": 192383
       },
       "Necromancy": {
-        "rank": 277947,
+        "rank": 282058,
         "level": 45,
         "xp": 62017
       }

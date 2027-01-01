@@ -1,0 +1,309 @@
+{
+  "timestamp": "2027-01-01T23:23:07.816Z",
+  "players": {
+    "Leihrio": {
+      "Overall": {
+        "rank": 568992,
+        "level": 1385,
+        "xp": 6376341
+      },
+      "Attack": {
+        "rank": 916450,
+        "level": 46,
+        "xp": 68385
+      },
+      "Defence": {
+        "rank": 531903,
+        "level": 72,
+        "xp": 964330
+      },
+      "Strength": {
+        "rank": 959746,
+        "level": 44,
+        "xp": 56535
+      },
+      "Constitution": {
+        "rank": 657647,
+        "level": 67,
+        "xp": 603240
+      },
+      "Ranged": {
+        "rank": 646230,
+        "level": 56,
+        "xp": 190275
+      },
+      "Prayer": {
+        "rank": 654455,
+        "level": 49,
+        "xp": 96586
+      },
+      "Magic": {
+        "rank": 702024,
+        "level": 57,
+        "xp": 216492
+      },
+      "Cooking": {
+        "rank": 968450,
+        "level": 37,
+        "xp": 28103
+      },
+      "Woodcutting": {
+        "rank": 833922,
+        "level": 52,
+        "xp": 124654
+      },
+      "Fletching": {
+        "rank": 685012,
+        "level": 47,
+        "xp": 82731
+      },
+      "Fishing": {
+        "rank": 957146,
+        "level": 35,
+        "xp": 24723
+      },
+      "Firemaking": {
+        "rank": 875032,
+        "level": 41,
+        "xp": 43113
+      },
+      "Crafting": {
+        "rank": 516971,
+        "level": 65,
+        "xp": 451859
+      },
+      "Smithing": {
+        "rank": 537576,
+        "level": 65,
+        "xp": 488715
+      },
+      "Mining": {
+        "rank": 490694,
+        "level": 71,
+        "xp": 838556
+      },
+      "Herblore": {
+        "rank": 688868,
+        "level": 27,
+        "xp": 9955
+      },
+      "Agility": {
+        "rank": 561370,
+        "level": 50,
+        "xp": 106116
+      },
+      "Thieving": {
+        "rank": 567466,
+        "level": 50,
+        "xp": 111216
+      },
+      "Slayer": {
+        "rank": 516444,
+        "level": 56,
+        "xp": 185105
+      },
+      "Farming": {
+        "rank": 514844,
+        "level": 41,
+        "xp": 41503
+      },
+      "Runecrafting": {
+        "rank": 638874,
+        "level": 41,
+        "xp": 44986
+      },
+      "Hunter": {
+        "rank": 651930,
+        "level": 23,
+        "xp": 6482
+      },
+      "Construction": {
+        "rank": 523690,
+        "level": 51,
+        "xp": 115420
+      },
+      "Summoning": {
+        "rank": 533511,
+        "level": 36,
+        "xp": 25971
+      },
+      "Dungeoneering": {
+        "rank": 619942,
+        "level": 38,
+        "xp": 31774
+      },
+      "Divination": {
+        "rank": 414379,
+        "level": 60,
+        "xp": 296856
+      },
+      "Invention": {
+        "rank": -1,
+        "level": 1,
+        "xp": 0
+      },
+      "Archaeology": {
+        "rank": 384347,
+        "level": 33,
+        "xp": 19251
+      },
+      "Necromancy": {
+        "rank": 217284,
+        "level": 74,
+        "xp": 1103409
+      }
+    },
+    "Qwacker22": {
+      "Overall": {
+        "rank": 441740,
+        "level": 1764,
+        "xp": 24673934
+      },
+      "Attack": {
+        "rank": 480521,
+        "level": 76,
+        "xp": 1472771
+      },
+      "Defence": {
+        "rank": 475704,
+        "level": 77,
+        "xp": 1532973
+      },
+      "Strength": {
+        "rank": 395142,
+        "level": 85,
+        "xp": 3458798
+      },
+      "Constitution": {
+        "rank": 485420,
+        "level": 81,
+        "xp": 2246907
+      },
+      "Ranged": {
+        "rank": 600577,
+        "level": 61,
+        "xp": 309221
+      },
+      "Prayer": {
+        "rank": 569873,
+        "level": 55,
+        "xp": 171037
+      },
+      "Magic": {
+        "rank": 597972,
+        "level": 66,
+        "xp": 500272
+      },
+      "Cooking": {
+        "rank": 719426,
+        "level": 54,
+        "xp": 151144
+      },
+      "Woodcutting": {
+        "rank": 529202,
+        "level": 74,
+        "xp": 1123453
+      },
+      "Fletching": {
+        "rank": 531663,
+        "level": 65,
+        "xp": 476663
+      },
+      "Fishing": {
+        "rank": 616327,
+        "level": 60,
+        "xp": 287422
+      },
+      "Firemaking": {
+        "rank": 468018,
+        "level": 71,
+        "xp": 869933
+      },
+      "Crafting": {
+        "rank": 400605,
+        "level": 80,
+        "xp": 1987987
+      },
+      "Smithing": {
+        "rank": 347230,
+        "level": 82,
+        "xp": 2586545
+      },
+      "Mining": {
+        "rank": 290403,
+        "level": 88,
+        "xp": 4766377
+      },
+      "Herblore": {
+        "rank": 598578,
+        "level": 40,
+        "xp": 37731
+      },
+      "Agility": {
+        "rank": 425012,
+        "level": 67,
+        "xp": 548958
+      },
+      "Thieving": {
+        "rank": 467728,
+        "level": 58,
+        "xp": 236766
+      },
+      "Slayer": {
+        "rank": 477999,
+        "level": 61,
+        "xp": 313582
+      },
+      "Farming": {
+        "rank": 500542,
+        "level": 43,
+        "xp": 51865
+      },
+      "Runecrafting": {
+        "rank": 723532,
+        "level": 33,
+        "xp": 18581
+      },
+      "Hunter": {
+        "rank": 418921,
+        "level": 62,
+        "xp": 335823
+      },
+      "Construction": {
+        "rank": 504455,
+        "level": 53,
+        "xp": 144310
+      },
+      "Summoning": {
+        "rank": 474658,
+        "level": 50,
+        "xp": 101464
+      },
+      "Dungeoneering": {
+        "rank": 499636,
+        "level": 53,
+        "xp": 139371
+      },
+      "Divination": {
+        "rank": 395873,
+        "level": 67,
+        "xp": 549580
+      },
+      "Invention": {
+        "rank": -1,
+        "level": 1,
+        "xp": 0
+      },
+      "Archaeology": {
+        "rank": 300293,
+        "level": 56,
+        "xp": 192383
+      },
+      "Necromancy": {
+        "rank": 282224,
+        "level": 45,
+        "xp": 62017
+      }
+    }
+  }
+}
